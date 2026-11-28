@@ -968,6 +968,40 @@ main .h1 {
   color: inherit;
 }
 
+/* Publisher link shares a row with the abstract toggle and drops below an open abstract. */
+.paper-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 18px;
+  min-width: 0;
+}
+
+.paper-actions .paper-abstract {
+  min-width: 0;
+}
+
+.paper-item .paper-publisher {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 24px;
+  padding: 2px 0;
+  font-family: 'Work Sans', sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--home-muted);
+}
+
+.paper-item .paper-publisher .fa {
+  font-size: 10px;
+}
+
+.paper-item .paper-publisher:is(:hover, :focus-visible),
+.paper-item .paper-publisher:is(:hover, :focus-visible) * {
+  color: var(--home-link);
+}
+
 .paper-meta,
 .paper-status,
 .paper-date {
