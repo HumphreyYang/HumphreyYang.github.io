@@ -1110,26 +1110,6 @@ main .h1 {
   box-shadow: none;
 }
 
-.embed-frame {
-  display: block;
-  width: 100%;
-  border: 0;
-  border-radius: 2px;
-  background: transparent;
-}
-
-.embed-center {
-  display: flex;
-  margin-top: 24px;
-}
-
-.trail-embeds {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
-  gap: 24px;
-  margin: 24px 0 20px;
-}
-
 :is(.home-body, .page-body) footer {
   display: flex;
   justify-content: space-between;
