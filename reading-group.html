@@ -43,7 +43,66 @@
 
     <section class="page-card" aria-label="Meetings">
       <!-- Add future meetings as separate reading-session details elements. -->
-      <details class="reading-session reading-session-standard" id="december-3" open>
+      <details class="reading-session reading-session-standard" id="december-10" open>
+        <summary>
+          <span class="reading-session-heading">
+            <span class="reading-session-date"><time datetime="2026-12-10">10 December 2026</time></span>
+          </span>
+          <span class="reading-session-toggle" aria-hidden="true"></span>
+        </summary>
+
+        <div class="reading-session-content">
+          <section class="reading-schedule" aria-labelledby="december-10-agenda">
+            <h2 id="december-10-agenda">Meeting schedule</h2>
+            <ol class="page-list reading-list" role="list">
+              <li class="reading-entry">
+                <div class="reading-participant">
+                  <h3>Renan Muta</h3>
+                </div>
+                <div class="paper-item">
+                  <span class="paper-title">A Competitive Entrepreneurial Model of a Stock Market</span>
+                </div>
+              </li>
+            </ol>
+          </section>
+
+          <section class="reading-materials reading-meeting-details" aria-labelledby="december-10-details">
+            <h2 id="december-10-details">Meeting details</h2>
+            <dl class="reading-meeting-facts">
+              <div>
+                <dt>Date</dt>
+                <dd>
+                  <time datetime="2026-12-10">Thursday, December 10, 2026</time>
+                </dd>
+              </div>
+              <div>
+                <dt>Time</dt>
+                <dd><time datetime="2026-12-10T17:00:00-05:00">5 pm</time> (Eastern)</dd>
+              </div>
+              <div>
+                <dt>Location</dt>
+                <dd>SHDH 2401, Steinberg Hall-Dietrich Hall, 3620 Locust Walk, Philadelphia, PA 19104</dd>
+              </div>
+            </dl>
+          </section>
+
+          <section class="reading-materials reading-extra-materials" aria-labelledby="december-10-materials">
+            <h2 id="december-10-materials">Extra material</h2>
+            <p>This session builds on the material covered on December 3.</p>
+            <div class="reading-background">
+              <section aria-labelledby="december-10-stock-market">
+                <h4 id="december-10-stock-market">A Competitive Entrepreneurial Model of a Stock Market</h4>
+                <ul>
+                  <li>Kihlstrom, Richard E., and Jean-Jacques Laffont. 1982. “<a href="https://www.nber.org/books-and-chapters/economics-information-and-uncertainty/competitive-entrepreneurial-model-stock-market" target="_blank" rel="noopener noreferrer">A Competitive Entrepreneurial Model of a Stock Market</a>.” In <em>The Economics of Information and Uncertainty</em>, edited by John J. McCall, 141–202. Chicago: University of Chicago Press.</li>
+                  <li><a href="https://python-advanced.quantecon.org/entrepreneurial_stock_market.html" target="_blank" rel="noopener noreferrer">55. A Competitive Entrepreneurial Model of a Stock Market</a></li>
+                </ul>
+              </section>
+            </div>
+          </section>
+        </div>
+      </details>
+
+      <details class="reading-session reading-session-standard" id="december-3">
         <summary>
           <span class="reading-session-heading">
             <span class="reading-session-date"><time datetime="2026-12-03">3 December 2026</time></span>
@@ -62,6 +121,7 @@
                 <div class="paper-item">
                   <span class="paper-title">Speculative Investor Behavior and Learning</span>
                 </div>
+                <a class="reading-slides" href="meeting/slides/20261203_Mendez.pdf" target="_blank" rel="noopener noreferrer" aria-label="Slides by Juan Camilo Mendez Vizcaino, December 3">Slides</a>
               </li>
               <li class="reading-entry">
                 <div class="reading-participant">
@@ -112,6 +172,29 @@
                 </ul>
               </section>
             </div>
+          </section>
+
+          <section class="reading-materials reading-extra-materials" aria-labelledby="december-3-follow-up">
+            <h2 id="december-3-follow-up">Follow-up from Tom</h2>
+            <p>After our discussion of the equilibrium price function that agents take as given, Tom suggested asking what the two types of agents know and what they don’t know.</p>
+            <div class="reading-background">
+              <section aria-labelledby="december-3-know">
+                <h4 id="december-3-know">What agents know</h4>
+                <ul>
+                  <li>Their own preferences and opportunities</li>
+                  <li>The manifold of probability models</li>
+                  <li>The history <em>s</em><sup><em>t</em></sup> at <em>t</em></li>
+                  <li><em>And</em> the price function <em>p</em>(<em>s</em>)</li>
+                </ul>
+              </section>
+              <section aria-labelledby="december-3-dont-know">
+                <h4 id="december-3-dont-know">What agents don’t know</h4>
+                <ul>
+                  <li>The parameter <em>θ</em> that indexes the manifold of probability models. They are learning about that parameter.</li>
+                </ul>
+              </section>
+            </div>
+            <p>There is also a small literature about agents not knowing the price function <em>p</em>(·), inspired partly by foundational work on rational expectations equilibria and more directly by some asset pricing anomalies.</p>
           </section>
         </div>
       </details>
