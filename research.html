@@ -80,21 +80,23 @@
             <p>The welfare cost of model uncertainty depends on its source and amount. A household at a percentile of the consumption distribution may distrust the conditional distribution of consumption innovations, the transition probabilities that move it across percentiles, or both. We assign a separate relative-entropy penalty to each doubt in a nested multiplier recursion and estimate both components from Consumer Expenditure Survey data for 1990Q1–2024Q1, ranking households once by consumption and once by private income. Under expected utility, mobility redistributes welfare costs across percentiles and leaves their long-run average unchanged. Doubts about the transition matrix break that neutrality. At a common detection-error probability, doubts raise the cost of consumption risk to about 0.21–0.22 annual percentage points of consumption growth. At the 10th, 50th, and 90th percentiles, the increment from transition uncertainty is 1.3–1.6 times the increment from innovation uncertainty.</p>
           </details>
         </li>
-        <li class="paper-item">
-          <a class="paper-link" href="https://arxiv.org/abs/2411.11062"><span class="paper-title">Dynamic Programming: From Local Optimality to Global Optimality</span></a>
-          <span class="paper-meta">with John Stachurski &amp; Jingni Yang</span>
-          <span class="paper-status">Revise and Resubmit at Journal of Economic Theory</span>
-          <details class="paper-abstract">
-            <summary>Abstract</summary>
-            <p>In the theory of dynamic programming, an optimal policy is a policy whose lifetime value dominates that of all other policies from every possible initial condition in the state space. This raises a natural question: when does optimality from a single state imply optimality from every state? Working in a general setting, we provide sufficient conditions for this property that relate to reachability and irreducibility. Our results have significant implications for modern policy-based algorithms used to solve large-scale dynamic programs. We illustrate our findings by applying them to an optimal savings problem via an algorithm that implements gradient ascent in a policy space constructed from neural networks.</p>
-          </details>
-        </li>
       </ul>
     </section>
 
     <section class="page-card">
       <h2>Published papers</h2>
       <ul class="page-list">
+        <li class="paper-item">
+          <a class="paper-link download-link" href="papers/opt.pdf"><span class="paper-title">Dynamic Programming: From Local Optimality to Global Optimality</span></a>
+          <span class="paper-meta">Accepted at <em>Journal of Economic Theory</em></span>
+          <span class="paper-meta">with John Stachurski &amp; Jingni Yang</span>
+          <div class="paper-actions">
+            <details class="paper-abstract">
+              <summary>Abstract</summary>
+              <p>Some machine-learning methods attempt to solve dynamic programs by computing policies that maximize average lifetime value over a sample of initial states. We ask when the resulting policies are optimal (i.e., maximal from every state). Working on general state spaces, we show that optimality at the sampled states propagates to reachable states and, under irreducibility of the state process, to the whole state space. When irreducibility fails, a small full-support perturbation of the transition kernel can restore it, and the error introduced by the perturbation vanishes with the perturbation size. Applications to savings, natural resource management, and stopping problems illustrate the key ideas.</p>
+            </details>
+          </div>
+        </li>
         <li class="paper-item">
           <a class="paper-link download-link" href="papers/cex_dmd.pdf"><span class="paper-title">Aggregate Shocks and Cross-Section Dynamics: Quantifying Redistribution and Insurance in US Household Data</span></a>
           <span class="paper-meta">Accepted at <em>Journal of Political Economy Macroeconomics</em></span>
